@@ -6,6 +6,7 @@ import '@mantine/notifications/styles.css';
 import '@mantine/dates/styles.css';
 import AppRoutes from './Routes/AppRoutes';
 import { Notifications } from '@mantine/notifications';
+import {PrimeReactProvider} from 'primereact/api';
 import { Provider } from 'react-redux';
 import Store from './Store';
 
@@ -32,6 +33,7 @@ function App() {
   return (
     <Provider store={Store}>
      <MantineProvider theme={theme}>
+      <PrimeReactProvider>
       <Notifications position='top-center'
       styles={{
     notification: {
@@ -41,6 +43,7 @@ function App() {
     },
   }}/>
     <AppRoutes/>
+    </PrimeReactProvider>
     </MantineProvider>
     </Provider>
   );

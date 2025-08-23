@@ -10,19 +10,21 @@ import DoctorDashboard from '../Layout/DoctorDashboard'
 import PatientDashboard from '../Layout/PatientDashboard'
 import PatientProfilePage from '../pages/Patient/PatientProfilePage'
 import DoctorProfilePage from '../pages/doctor/DoctorProfilePage'
+import PatientAppointment from '../pages/Patient/PatientAppointment'
 
 const AppRoutes = () => {
   return (
     <BrowserRouter>
     
         <Routes>
+          <Route path='/' element={<PublicRoute><LoginPage/></PublicRoute>}/>
           <Route path='/login' element={<PublicRoute><LoginPage/></PublicRoute>}/>
           <Route path='/register' element={<PublicRoute><RegisterPage/></PublicRoute>}/>
-          <Route path='/' element={<ProtectedRoute><AdminDashboard/></ProtectedRoute>}>
-               <Route path="/dashboard" element={<Random />}/>
-                <Route path="/pharmacy" element={<Random />}/>
-                 <Route path="/patients" element={<Random />}/>
-                  <Route path="/doctors" element={<Random />}/>
+          <Route path='/admin' element={<ProtectedRoute><AdminDashboard/></ProtectedRoute>}>
+               <Route path="dashboard" element={<Random />}/>
+                <Route path="pharmacy" element={<Random />}/>
+                 <Route path="patients" element={<Random />}/>
+                  <Route path="doctors" element={<Random />}/>
           </Route>
             <Route path='/doctor' element={<ProtectedRoute><DoctorDashboard/></ProtectedRoute>}>
                <Route path="dashboard" element={<Random />}/>
@@ -35,7 +37,7 @@ const AppRoutes = () => {
                 
                <Route path="dashboard" element={<Random />}/>
                <Route path="profile" element={<PatientProfilePage />}/>
-                <Route path="appointment" element={<Random />}/>
+                <Route path="appointment" element={<PatientAppointment />}/>
                  <Route path="book" element={<Random />}/>
                  
           </Route>

@@ -14,7 +14,7 @@ const links=[
   },
  
   {
-    name:"Appointments", url:"/patient/appointments", icon:<IconCalendarCheck stroke={1.5}/>
+    name:"Appointments", url:"/patient/appointment", icon:<IconCalendarCheck stroke={1.5}/>
   },
  
   {
