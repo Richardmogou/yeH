@@ -1,3 +1,4 @@
+import axios from "axios";
 import axiosInstance from "../Interceptor/AxiosInterceptor";
 
 
@@ -15,8 +16,10 @@ const updateDoctor=async(doctor: any)=>{
 
 }
 const getDoctorDropdown=async()=>{
-    return axiosInstance.get('/profile/doctor/getDropdown')
-    .then((response:any)=>response.data)
-    .catch((error:any)=>{throw error;})
+     return axiosInstance.get('/profile/doctor/dropdowns')
+     .then((response:any)=>response.data)
+     .catch((error:any)=>{throw error;})
+
+  
 }
 export {getDoctor, updateDoctor, getDoctorDropdown};

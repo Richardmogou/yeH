@@ -26,6 +26,7 @@ import { useDisclosure } from '@mantine/hooks';
 import { getDoctorDropdown } from '../../service/DoctorProfileService';
 import { DateTimePicker } from '@mantine/dates';
 import { useForm } from '@mantine/form';
+import { appointmentReasons } from '../../data/DropdownData';
 
 interface Country {
   name: string;
@@ -100,68 +101,7 @@ const Appointment = () => {
     };
     []
     useEffect(() => {
-      setCustomers([{
-    id: 1000,
-    name: 'Richard mogou',
-    country: {
-        name: 'cameroun',
-        code: 'cr'
-    },
-    company: 'pkf, John B Jr',
-    date: '2015-09-13',
-    status: 'unqualified',
-    verified: true,
-    activity: 17,
-    representative: {
-        name: 'Sarah Mogou',
-        image: 'ionibowcher.png'
-    },
-    balance: 70663
-},{
-    id: 1001,
-    name: 'Sarah Mogou',
-    country: { name: 'Cameroun', code: 'cr' },
-    company: 'Mogou Consulting',
-    date: '2016-04-22',
-    status: 'qualified',
-    verified: false,
-    activity: 23,
-    representative: { name: 'Richard Mogou', image: 'richardmogou.png' },
-    balance: 48200
-  },  {
-    id: 1002,
-    name: 'Daniel Mogou',
-    country: { name: 'Côte d’Ivoire', code: 'ci' },
-    company: 'IvoryTech Ltd',
-    date: '2018-11-05',
-    status: 'proposal',
-    verified: true,
-    activity: 12,
-    representative: { name: 'Sarah Mogou', image: 'sarahmogou.png' },
-    balance: 31500
-  },  {
-    id: 1003,
-    name: 'Clarisse Mogou',
-    country: { name: 'Senegal', code: 'sn' },
-    company: 'SenDev Group',
-    date: '2020-02-17',
-    status: 'renewal',
-    verified: false,
-    activity: 8,
-    representative: { name: 'Daniel Mogou', image: 'danielmogou.png' },
-    balance: 22890
-  },{
-    id: 1004,
-    name: 'Jean Mogou',
-    country: { name: 'Cameroun', code: 'cr' },
-    company: 'Mogou Holdings',
-    date: '2021-07-30',
-    status: 'negotiation',
-    verified: true,
-    activity: 31,
-    representative: { name: 'Clarisse Mogou', image: 'clarissemogou.png' },
-    balance: 89400
-  }])
+  
 
   getDoctorDropdown().then((data)=>{
     console.log(data);

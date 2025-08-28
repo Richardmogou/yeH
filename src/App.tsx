@@ -9,6 +9,7 @@ import { Notifications } from '@mantine/notifications';
 import {PrimeReactProvider} from 'primereact/api';
 import { Provider } from 'react-redux';
 import Store from './Store';
+import { ModalsProvider } from '@mantine/modals';
 
 
 const theme = createTheme({
@@ -33,6 +34,7 @@ function App() {
   return (
     <Provider store={Store}>
      <MantineProvider theme={theme}>
+      <ModalsProvider>
       <PrimeReactProvider>
       <Notifications position='top-center'
       styles={{
@@ -44,6 +46,7 @@ function App() {
   }}/>
     <AppRoutes/>
     </PrimeReactProvider>
+    </ModalsProvider>
     </MantineProvider>
     </Provider>
   );

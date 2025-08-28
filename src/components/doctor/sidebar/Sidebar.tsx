@@ -14,7 +14,7 @@ const links=[
   },
  
   {
-    name:"Appointments", url:"/doctor/appointments", icon:<IconCalendarCheck stroke={1.5}/>
+    name:"Appointments", url:"/doctor/appointment", icon:<IconCalendarCheck stroke={1.5}/>
   },
   {
     name:"Patients", url:"/doctor/patients", icon:<IconMoodHeart stroke={1.5}/>
@@ -30,10 +30,15 @@ const Sidebar = () => {
       <div className='w-64'>
 
       </div>
-    <div className='fixed bg-dark h-screen hide-scrollbar overflow-y-auto w-64 flex flex-col gap-7 items-center '>
-        <div className='fixed z-[500] bg-dark py-3 text-primary-400 flex  gap-1 items-center'>
-          <IconLetterHSmall size={40} stroke={2.5}/>
-          <span className='font-heading text-3xl'>Hrichy48</span>
+    <div className='fixed bg-gradient-to-t
+from-[#2dd4bf]
+to-[#1f2937] h-screen hide-scrollbar overflow-y-auto w-64 flex flex-col gap-7 items-center '>
+        <div className='fixed z-[500]  py-3 text-primary-400 flex w-64 gap-1 items-center '>
+          <div className="mb-8">
+            <div className="w-12 h-12 bg-primary-600 rounded-lg flex items-center justify-center">
+              <span className="text-white font-bold text-xl">H</span>
+            </div>
+          </div>
         </div>
         <div className='flex flex-col gap-5 mt-20 '>
 

@@ -11,6 +11,8 @@ import PatientDashboard from '../Layout/PatientDashboard'
 import PatientProfilePage from '../pages/Patient/PatientProfilePage'
 import DoctorProfilePage from '../pages/doctor/DoctorProfilePage'
 import PatientAppointment from '../pages/Patient/PatientAppointment'
+import DoctorAppointment from '../pages/doctor/DoctorAppointment'
+import DoctorAppointmentDetails from '../pages/doctor/DoctorAppointmentDetails'
 
 const AppRoutes = () => {
   return (
@@ -31,7 +33,8 @@ const AppRoutes = () => {
                <Route path="profile" element={<DoctorProfilePage />}/>
                 <Route path="pharmacy" element={<Random />}/>
                  <Route path="patients" element={<Random />}/>
-                  <Route path="appointment" element={<Random />}/>
+                  <Route path="appointment" element={<DoctorAppointment />}/>
+                  <Route path="appointment/:id" element={<DoctorAppointmentDetails />}/>
           </Route>
             <Route path='/patient' element={<ProtectedRoute><PatientDashboard/></ProtectedRoute>}>
                 

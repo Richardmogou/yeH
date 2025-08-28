@@ -46,5 +46,68 @@ const doctorDepartments=[
     "Anesthesiology",
     "Pathology",
     "Emergency Medicine"
+];
+const appointmentReasons = [
+  "Routine Checkup",
+  "Follow-up Visit",
+  "New Symptoms",
+  "Lab Test Review",
+  "Prescription Renewal",
+  "Vaccination",
+  "Pre-surgery Consultation",
+  "Post-surgery Follow-up",
+  "Mental Health Evaluation",
+  "Specialist Referral",
+  "Diagnostic Imaging",
+  "Chronic Condition Management",
+  "Physical Therapy",
+  "Emergency Consultation",
+];
+const symptoms=[
+  "Shortness of Breath",
+  "Chest Pain",
+  "Nausea",
+  "Vomiting",
+  "Diarrhea",
+  "Dizziness",
+  "Muscle Pain",
+  "Loss of Taste",
+  "Loss of smell",
+  "Abdominal Pain",
+  "Back Pain",
+  "Rash",
+  "Joint Pain",
+  "Chills",
+  "Runny Nose"
+];
+const tests=[
+  "Liver Function Test",
+  "Kidney Function Test",
+  "ECG",
+  "MRI Scan",
+  "CT Scan",
+  "Thyroid Profile",
+  "Lipid Profile",
+  "Dengue Test",
+  "COVID-19 PCR",
+  "Malaria Test",
+  "Stool Test",
+  "Ultrasound",
+  "Vitamin D Test",
+  "Hemoglobin Test",
+  "Allergy Test"
+];
+const dosageFrquencies=[
+  "1-0-0",
+  "0-1-0",
+  "0-0-1",
+  "1-1-0",
+  "1-0-1",
+  "0-1-1",
+  "1-1-1",
+  "0-0-0",
+  "1-0-0.5",
+  "1-0-0 (SOS)",
+  "1-0-1 (Alt Day)",
 ]
-export { bloodGroups, doctorSpecializations, doctorDepartments, bloodGroup}
+export { bloodGroups, doctorSpecializations, doctorDepartments, bloodGroup,  appointmentReasons,symptoms, tests, dosageFrquencies}
